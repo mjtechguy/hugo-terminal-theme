@@ -1,0 +1,118 @@
+{{ define "main" }}
+<div class="blog-list container">
+  <header class="blog-header">
+    <h1 class="terminal-prompt">&gt; Blog_</h1>
+    {{ if .Content }}
+      <div class="blog-description">
+        {{ .Content }}
+      </div>
+    {{ end }}
+  </header>
+
+  <!-- Categories/Tags filter -->
+  <div class="blog-filters">
+    {{ if .Site.Taxonomies.categories }}
+      <div class="filter-group">
+        <span class="filter-label">CATEGORIES:</span>
+        {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
+          <a href="{{ "categories" | relURL }}/{{ $name | urlize }}" class="filter-tag">
+            {{ $name }} ({{ $taxonomy.Count }})
+          </a>
+        {{ end }}
+      </div>
+    {{ end }}
+  </div>
+
+  <!-- Blog posts -->
+  {{ $paginator := .Paginate .Pages }}
+  {{ if $paginator.Pages }}
+    {{ $cardWidth := .Site.Params.blog.cardWidth | default 3 }}
+    {{ $imageAspectRatio := .Site.Params.blog.imageAspectRatio | default "16x9" }}
+    {{ $showImage := .Site.Params.blog.showImage | default true }}
+    {{ $showExcerpt := .Site.Params.blog.showExcerpt | default true }}
+
+    <div class="blog-cards blog-cards-{{ $cardWidth }}">
+      {{ range $paginator.Pages }}
+        <article class="blog-card">
+          {{ if and $showImage .Params.featured_image }}
+            <div class="blog-card-image blog-card-image-{{ $imageAspectRatio }}">
+              <a href="{{ .Permalink }}">
+                {{- $featuredImg := partial "functions/get-featured-image.html" . -}}
+
+                {{- if $featuredImg -}}
+                  {{- /* Generate responsive images */ -}}
+                  {{- $small := $featuredImg.Resize "400x" -}}
+                  {{- $medium := $featuredImg.Resize "800x" -}}
+                  {{- $large := $featuredImg.Resize "1200x" -}}
+                  <img
+                    src="{{ $medium.RelPermalink }}"
+                    srcset="{{ $small.RelPermalink }} 400w, {{ $medium.RelPermalink }} 800w, {{ $large.RelPermalink }} 1200w"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 400px, 500px"
+                    alt="{{ .Title }}"
+                    width="{{ $featuredImg.Width }}"
+                    height="{{ $featuredImg.Height }}"
+                    loading="lazy"
+                    decoding="async">
+                {{- else -}}
+                  {{- /* Fallback for static images */ -}}
+                  <img src="{{ .Params.featured_image | relURL }}" alt="{{ .Title }}" loading="lazy" decoding="async">
+                {{- end -}}
+              </a>
+            </div>
+          {{ end }}
+
+          <div class="blog-card-content">
+            <div class="post-meta">
+              <time datetime="{{ .Date.Format "2006-01-02" }}" class="post-date">
+                {{ .Date.Format "Jan 02, 2006" }}
+              </time>
+              {{ if .Params.author }}
+                <span class="post-author">{{ .Params.author }}</span>
+              {{ end }}
+            </div>
+
+            <h2 class="post-title">
+              <a href="{{ .Permalink }}" class="terminal-link">
+                <span class="prompt">&gt;</span> {{ .Title }}
+              </a>
+            </h2>
+
+            {{ if .Params.categories }}
+              <div class="post-categories-inline">
+                {{ range .Params.categories }}
+                  <a href="{{ "categories" | relURL }}/{{ . | urlize }}" class="category-badge">{{ . }}</a>
+                {{ end }}
+              </div>
+            {{ end }}
+
+            {{ if $showExcerpt }}
+              {{ if .Params.description }}
+                <p class="post-excerpt">{{ .Params.description }}</p>
+              {{ else if .Summary }}
+                <p class="post-excerpt">{{ .Summary | truncate 150 }}</p>
+              {{ end }}
+            {{ end }}
+
+            <div class="blog-card-footer">
+              {{ if .Params.tags }}
+                <div class="post-tags">
+                  {{ range first 3 .Params.tags }}
+                    <span class="tag">#{{ . }}</span>
+                  {{ end }}
+                </div>
+              {{ end }}
+              <a href="{{ .Permalink }}" class="read-more-button terminal-button">Read More</a>
+            </div>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+
+    {{ partial "pagination.html" . }}
+  {{ else }}
+    <div class="no-posts">
+      <p class="terminal-prompt">&gt; No blog posts found_</p>
+    </div>
+  {{ end }}
+</div>
+{{ end }}

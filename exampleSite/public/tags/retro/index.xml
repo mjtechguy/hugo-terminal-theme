@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Retro on HighsideAI</title><link>https://example.com/tags/retro/</link><description>Recent content in Retro on HighsideAI</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 25 Jan 2024 09:00:00 +0000</lastBuildDate><atom:link href="https://example.com/tags/retro/index.xml" rel="self" type="application/rss+xml"/><item><title>The Retro Computing Renaissance</title><link>https://example.com/blog/retro-computing-renaissance/</link><pubDate>Thu, 25 Jan 2024 09:00:00 +0000</pubDate><guid>https://example.com/blog/retro-computing-renaissance/</guid><description>&lt;h2 id="a-return-to-simplicity">
+ A Return to Simplicity
+ &lt;a href="#a-return-to-simplicity" class="heading-anchor" aria-label="Link to A Return to Simplicity">#&lt;/a>
+&lt;/h2>
+&lt;p>The tech industry is experiencing a fascinating trend: developers are embracing retro terminal aesthetics in their modern workflows.&lt;/p>
+&lt;h3 id="the-appeal-of-retro">
+ The Appeal of Retro
+ &lt;a href="#the-appeal-of-retro" class="heading-anchor" aria-label="Link to The Appeal of Retro">#&lt;/a>
+&lt;/h3>
+&lt;p>What makes vintage terminal interfaces so compelling?&lt;/p>
+&lt;h4 id="nostalgia-factor">
+ Nostalgia Factor
+ &lt;a href="#nostalgia-factor" class="heading-anchor" aria-label="Link to Nostalgia Factor">#&lt;/a>
+&lt;/h4>
+&lt;p>For many developers, green-on-black terminals evoke memories of:&lt;/p>
+&lt;ul>
+&lt;li>Early programming experiences&lt;/li>
+&lt;li>Classic computer labs&lt;/li>
+&lt;li>The golden age of computing&lt;/li>
+&lt;/ul>
+&lt;h4 id="focus-and-minimalism">
+ Focus and Minimalism
+ &lt;a href="#focus-and-minimalism" class="heading-anchor" aria-label="Link to Focus and Minimalism">#&lt;/a>
+&lt;/h4>
+&lt;div class="alert alert-info">&lt;div class="alert-title">
+ &lt;span class="alert-icon">ℹ&lt;/span>
+ Less is More
+ &lt;/div>&lt;div class="alert-content">
+ Terminal interfaces eliminate visual clutter, allowing developers to focus on what matters: the code.
+ &lt;/div>
+&lt;/div>
+
+&lt;style>
+.alert {
+ border: 2px solid var(--border-color);
+ padding: 1rem;
+ margin: 1.5rem 0;
+ background-color: var(--bg-secondary);
+}
+
+.alert-title {
+ font-weight: 700;
+ margin-bottom: 0.5rem;
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ color: var(--accent);
+}
+
+.alert-icon {
+ font-size: 1.25rem;
+}
+
+.alert-content {
+ color: var(--fg-secondary);
+}
+
+.alert-warning {
+ border-color: #FFD700;
+}
+
+.alert-warning .alert-title {
+ color: #FFD700;
+}
+
+.alert-error {
+ border-color: #FF4444;
+}
+
+.alert-error .alert-title {
+ color: #FF4444;
+}
+
+.alert-success {
+ border-color: #00FF00;
+}
+
+.alert-success .alert-title {
+ color: #00FF00;
+}
+
+.alert-info {
+ border-color: var(--accent);
+}
+&lt;/style>
+
+&lt;h3 id="modern-implementation">
+ Modern Implementation
+ &lt;a href="#modern-implementation" class="heading-anchor" aria-label="Link to Modern Implementation">#&lt;/a>
+&lt;/h3>
+&lt;p>Today&amp;rsquo;s retro-inspired tools combine vintage aesthetics with modern features:&lt;/p></description></item><item><title>Welcome to Terminal Co.</title><link>https://example.com/blog/welcome-to-terminal/</link><pubDate>Mon, 15 Jan 2024 10:00:00 +0000</pubDate><guid>https://example.com/blog/welcome-to-terminal/</guid><description>&lt;h2 id="welcome-to-the-future-of-retro-computing">
+ Welcome to the Future of Retro Computing
+ &lt;a href="#welcome-to-the-future-of-retro-computing" class="heading-anchor" aria-label="Link to Welcome to the Future of Retro Computing">#&lt;/a>
+&lt;/h2>
+&lt;p>We&amp;rsquo;re excited to announce the launch of Terminal Co., a company dedicated to bringing the aesthetic charm of vintage terminal interfaces to modern computing solutions.&lt;/p>
+&lt;h3 id="our-mission">
+ Our Mission
+ &lt;a href="#our-mission" class="heading-anchor" aria-label="Link to Our Mission">#&lt;/a>
+&lt;/h3>
+&lt;blockquote>
+&lt;p>To bridge the gap between the elegant simplicity of classic terminal design and the powerful capabilities of modern technology.&lt;/p></description></item></channel></rss>

@@ -1,0 +1,38 @@
+{{- $title := .Get "title" -}}
+{{- $price := .Get "price" -}}
+{{- $link := .Get "link" -}}
+{{- $image := .Get "image" -}}
+{{- $description := .Inner -}}
+
+<article class="product-card shortcode-product">
+  {{- if $image -}}
+    <div class="product-image">
+      <a href="{{ $link | relURL }}">
+        <img src="{{ $image | relURL }}" alt="{{ $title }}" loading="lazy">
+      </a>
+    </div>
+  {{- end -}}
+
+  <div class="product-info">
+    <h3 class="product-title">
+      <a href="{{ $link | relURL }}" class="terminal-link">{{ $title }}</a>
+    </h3>
+
+    {{- if $price -}}
+      <div class="product-price">{{ $price }}</div>
+    {{- end -}}
+
+    {{- if $description -}}
+      <p class="product-description">{{ $description | .Page.RenderString }}</p>
+    {{- end -}}
+
+    <a href="{{ $link | relURL }}" class="terminal-button">View Details</a>
+  </div>
+</article>
+
+<style>
+.shortcode-product {
+  margin: 1.5rem 0;
+  max-width: 350px;
+}
+</style>

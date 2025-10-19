@@ -1,0 +1,24 @@
+{{- /*
+Format Date
+
+Returns a formatted date string based on site configuration.
+
+Usage:
+  {{ $formattedDate := partial "functions/format-date.html" .Date }}
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ $formattedDate }}</time>
+
+Parameters:
+  . (time.Time) - The date to format
+
+Returns: Formatted date string
+*/ -}}
+
+{{- $date := . -}}
+{{- $format := "Jan 02, 2006" -}}
+
+{{- /* Allow site-wide date format override */ -}}
+{{- with site.Params.dateFormat -}}
+  {{- $format = . -}}
+{{- end -}}
+
+{{- return $date.Format $format -}}

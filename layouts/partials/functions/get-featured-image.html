@@ -1,0 +1,31 @@
+{{- /*
+Get Featured Image Resource
+
+Returns the featured image resource for a page.
+First tries page resources, then falls back to global resources.
+
+Usage:
+  {{ $featuredImg := partial "functions/get-featured-image.html" . }}
+  {{ if $featuredImg }}
+    <img src="{{ $featuredImg.RelPermalink }}" alt="{{ .Title }}">
+  {{ end }}
+
+Returns: Image resource or nil
+*/ -}}
+
+{{- $image := "" -}}
+{{- $imagePath := .Params.featured_image -}}
+
+{{- if $imagePath -}}
+  {{- /* Try to get from page resources first */ -}}
+  {{- with .Resources.GetMatch $imagePath -}}
+    {{- $image = . -}}
+  {{- else -}}
+    {{- /* Fall back to global resources */ -}}
+    {{- with resources.Get $imagePath -}}
+      {{- $image = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $image -}}

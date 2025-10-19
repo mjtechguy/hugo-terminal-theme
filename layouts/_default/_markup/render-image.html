@@ -1,0 +1,80 @@
+{{- /*
+Markdown Image Render Hook with Responsive Image Processing
+
+This render hook automatically processes markdown images to create responsive
+images with multiple sizes and lazy loading.
+
+Features:
+- Automatic responsive image generation with srcset
+- Multiple sizes: 300px, 710px, 850px, 1420px widths
+- Lazy loading for better performance
+- Proper width/height attributes
+- WebP format support
+- Fallback for external images
+
+Usage in markdown:
+![Alt text](image.jpg "Title")
+*/ -}}
+
+{{- $src := .Destination -}}
+{{- $alt := .Text -}}
+{{- $title := .Title -}}
+
+{{- /* Check if this is an external image */ -}}
+{{- $isExternal := or (hasPrefix $src "http://") (hasPrefix $src "https://") -}}
+
+{{- if $isExternal -}}
+  {{- /* External image - just render as-is with lazy loading */ -}}
+  <img src="{{ $src }}" alt="{{ $alt }}" {{ with $title }}title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- else -}}
+  {{- /* Try to get the image resource */ -}}
+  {{- $image := "" -}}
+  {{- with $.Page.Resources.GetMatch $src -}}
+    {{- $image = . -}}
+  {{- else -}}
+    {{- with resources.Get $src -}}
+      {{- $image = . -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- if $image -}}
+    {{- /* Process image with responsive sizes */ -}}
+    {{- $imageSizes := slice 300 710 850 1420 -}}
+    {{- $imageConfig := $image.Resize "1x1" -}}
+    {{- $originalWidth := $image.Width -}}
+
+    {{- /* Generate srcset */ -}}
+    {{- $srcset := slice -}}
+    {{- range $imageSizes -}}
+      {{- if le . $originalWidth -}}
+        {{- $resized := $image.Resize (printf "%dx" .) -}}
+        {{- $srcset = $srcset | append (printf "%s %dw" $resized.RelPermalink .) -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- /* Add original image if larger than max size */ -}}
+    {{- if gt $originalWidth 1420 -}}
+      {{- $srcset = $srcset | append (printf "%s %dw" $image.RelPermalink $originalWidth) -}}
+    {{- end -}}
+
+    {{- /* Default to 850px version or original if smaller */ -}}
+    {{- $default := $image -}}
+    {{- if ge $originalWidth 850 -}}
+      {{- $default = $image.Resize "850x" -}}
+    {{- end -}}
+
+    <img
+      src="{{ $default.RelPermalink }}"
+      {{ if gt (len $srcset) 0 }}srcset="{{ delimit $srcset ", " }}"{{ end }}
+      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 850px, 1420px"
+      alt="{{ $alt }}"
+      {{ with $title }}title="{{ . }}"{{ end }}
+      width="{{ $image.Width }}"
+      height="{{ $image.Height }}"
+      loading="lazy"
+      decoding="async">
+  {{- else -}}
+    {{- /* Fallback: render as static image if not found in resources */ -}}
+    <img src="{{ $src | relURL }}" alt="{{ $alt }}" {{ with $title }}title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+  {{- end -}}
+{{- end -}}

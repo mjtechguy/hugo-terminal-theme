@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+{{ partial "head.html" . }}
+<body>
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+  {{ partial "header.html" . }}
+
+  {{ block "breadcrumbs" . }}
+    {{ if not .IsHome }}
+      {{ partial "breadcrumbs.html" . }}
+    {{ end }}
+  {{ end }}
+
+  <main id="main-content" class="main-content">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  {{ partial "footer.html" . }}
+
+  <!-- Scripts -->
+  {{- $js := resources.Get "js/theme.js" -}}
+  {{- if hugo.IsProduction -}}
+    {{- $js = $js | minify | fingerprint "sha512" -}}
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous"></script>
+  {{- else -}}
+    <script src="{{ $js.RelPermalink }}"></script>
+  {{- end -}}
+  {{ block "scripts" . }}{{ end }}
+</body>
+</html>

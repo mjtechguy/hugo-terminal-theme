@@ -1,0 +1,79 @@
+{{ if .Paginator }}
+  {{ if gt .Paginator.TotalPages 1 }}
+    <nav class="pagination" role="navigation" aria-label="Pagination">
+      <ul class="pagination-list">
+        <!-- First page -->
+        {{ if .Paginator.HasPrev }}
+          <li class="pagination-item">
+            <a href="{{ .Paginator.First.URL }}" class="pagination-link" aria-label="First page">
+              ««
+            </a>
+          </li>
+        {{ end }}
+
+        <!-- Previous page -->
+        {{ if .Paginator.HasPrev }}
+          <li class="pagination-item">
+            <a href="{{ .Paginator.Prev.URL }}" class="pagination-link" aria-label="Previous page">
+              «
+            </a>
+          </li>
+        {{ else }}
+          <li class="pagination-item disabled">
+            <span class="pagination-link">«</span>
+          </li>
+        {{ end }}
+
+        <!-- Page numbers -->
+        {{ $pag := .Paginator }}
+        {{ $window := 2 }}
+        {{ $start := add $pag.PageNumber (mul $window -1) }}
+        {{ $end := add $pag.PageNumber $window }}
+        {{ if lt $start 1 }}
+          {{ $start = 1 }}
+        {{ end }}
+        {{ if gt $end $pag.TotalPages }}
+          {{ $end = $pag.TotalPages }}
+        {{ end }}
+
+        {{ range $pag.Pagers }}
+          {{ $pageNum := .PageNumber }}
+          {{ if and (ge $pageNum $start) (le $pageNum $end) }}
+            <li class="pagination-item{{ if eq $pageNum $pag.PageNumber }} active{{ end }}">
+              <a href="{{ .URL }}" class="pagination-link" aria-label="Page {{ $pageNum }}"{{ if eq $pageNum $pag.PageNumber }} aria-current="page"{{ end }}>
+                {{ $pageNum }}
+              </a>
+            </li>
+          {{ end }}
+        {{ end }}
+
+        <!-- Next page -->
+        {{ if .Paginator.HasNext }}
+          <li class="pagination-item">
+            <a href="{{ .Paginator.Next.URL }}" class="pagination-link" aria-label="Next page">
+              »
+            </a>
+          </li>
+        {{ else }}
+          <li class="pagination-item disabled">
+            <span class="pagination-link">»</span>
+          </li>
+        {{ end }}
+
+        <!-- Last page -->
+        {{ if .Paginator.HasNext }}
+          <li class="pagination-item">
+            <a href="{{ .Paginator.Last.URL }}" class="pagination-link" aria-label="Last page">
+              »»
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+
+      <!-- Page info -->
+      <div class="pagination-info">
+        Page {{ .Paginator.PageNumber }} of {{ .Paginator.TotalPages }}
+      </div>
+    </nav>
+  {{ end }}
+{{ end }}

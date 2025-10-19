@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Documentation on HighsideAI</title><link>https://example.com/docs/</link><description>Recent content in Documentation on HighsideAI</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 01 Jan 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://example.com/docs/index.xml" rel="self" type="application/rss+xml"/><item><title>Getting Started</title><link>https://example.com/docs/getting-started/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/docs/getting-started/</guid><description>&lt;h2 id="welcome-to-terminal-co">
+ Welcome to Terminal Co.
+ &lt;a href="#welcome-to-terminal-co" class="heading-anchor" aria-label="Link to Welcome to Terminal Co.">#&lt;/a>
+&lt;/h2>
+&lt;p>This guide will help you get started with our products and services.&lt;/p>
+&lt;h3 id="installation">
+ Installation
+ &lt;a href="#installation" class="heading-anchor" aria-label="Link to Installation">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="terminal-ide-pro">
+ Terminal IDE Pro
+ &lt;a href="#terminal-ide-pro" class="heading-anchor" aria-label="Link to Terminal IDE Pro">#&lt;/a>
+&lt;/h4>
+&lt;p>&lt;strong>macOS/Linux:&lt;/strong>&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">curl -fsSL https://get.terminalco.dev &lt;span class="p">|&lt;/span> sh
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;strong>Windows:&lt;/strong>&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-powershell" data-lang="powershell">&lt;span class="line">&lt;span class="cl">&lt;span class="nb">iwr &lt;/span>&lt;span class="n">-useb&lt;/span> &lt;span class="n">https&lt;/span>&lt;span class="err">:&lt;/span>&lt;span class="p">//&lt;/span>&lt;span class="n">get&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="py">terminalco&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="n">dev&lt;/span>&lt;span class="p">/&lt;/span>&lt;span class="n">install&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="py">ps1&lt;/span> &lt;span class="p">|&lt;/span> &lt;span class="nb">iex
+&lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="verify-installation">
+ Verify Installation
+ &lt;a href="#verify-installation" class="heading-anchor" aria-label="Link to Verify Installation">#&lt;/a>
+&lt;/h4>
+&lt;div class="terminal-box shortcode-terminal">
+ &lt;div class="terminal-header">
+ &lt;span class="terminal-prompt">&amp;gt;_&lt;/span>
+ &lt;/div>
+ &lt;div class="terminal-content">
+ $ terminal-ide &amp;ndash;version
+Terminal IDE Pro v2.0.0
+ &lt;/div>
+&lt;/div>
+
+&lt;style>
+.shortcode-terminal {
+ margin: 1.5rem 0;
+}
+
+.terminal-header {
+ background-color: var(--bg-tertiary);
+ padding: 0.5rem 1rem;
+ border-bottom: 1px solid var(--border-color);
+ font-size: 0.875rem;
+}
+
+.terminal-content {
+ padding: 1rem;
+}
+
+.terminal-content pre {
+ margin: 0;
+ background: none;
+ border: none;
+ padding: 0;
+}
+
+.terminal-content code {
+ background: none;
+ border: none;
+ padding: 0;
+}
+&lt;/style>
+
+&lt;h3 id="first-steps">
+ First Steps
+ &lt;a href="#first-steps" class="heading-anchor" aria-label="Link to First Steps">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="1-launch-the-ide">
+ 1. Launch the IDE
+ &lt;a href="#1-launch-the-ide" class="heading-anchor" aria-label="Link to 1. Launch the IDE">#&lt;/a>
+&lt;/h4>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">terminal-ide
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="2-configure-your-preferences">
+ 2. Configure Your Preferences
+ &lt;a href="#2-configure-your-preferences" class="heading-anchor" aria-label="Link to 2. Configure Your Preferences">#&lt;/a>
+&lt;/h4>
+&lt;p>Press &lt;code>Ctrl+,&lt;/code> to open settings, or:&lt;/p></description></item></channel></rss>

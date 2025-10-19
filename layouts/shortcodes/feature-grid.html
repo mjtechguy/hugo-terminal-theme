@@ -1,0 +1,38 @@
+{{- $features := .Site.Data.features -}}
+
+<div class="features-grid shortcode-features">
+  {{- if $features -}}
+    {{- range $features -}}
+      <div class="feature-card">
+        {{- if .icon -}}
+          <div class="feature-icon">{{ .icon | safeHTML }}</div>
+        {{- end -}}
+        <h3 class="feature-title">{{ .title }}</h3>
+        <p class="feature-description">{{ .description }}</p>
+      </div>
+    {{- end -}}
+  {{- else -}}
+    {{- /* Fallback if no data file exists */ -}}
+    <div class="feature-card">
+      <div class="feature-icon">▶</div>
+      <h3 class="feature-title">Fast Performance</h3>
+      <p class="feature-description">Optimized for speed and efficiency</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">●</div>
+      <h3 class="feature-title">Responsive Design</h3>
+      <p class="feature-description">Works seamlessly on all devices</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">■</div>
+      <h3 class="feature-title">Easy to Customize</h3>
+      <p class="feature-description">Flexible configuration options</p>
+    </div>
+  {{- end -}}
+</div>
+
+<style>
+.shortcode-features {
+  margin: 2rem 0;
+}
+</style>

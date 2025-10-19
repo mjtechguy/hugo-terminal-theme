@@ -1,0 +1,31 @@
+name = "Terminal"
+license = "MIT"
+licenselink = "https://github.com/yourusername/hugo-terminal-theme/blob/main/LICENSE"
+description = "A retro green screen terminal-inspired Hugo theme with light/dark modes, perfect for company websites, blogs, portfolios, and documentation"
+homepage = "https://github.com/yourusername/hugo-terminal-theme"
+tags = ["terminal", "retro", "green screen", "monochrome", "company", "blog", "portfolio", "documentation", "responsive", "dark mode"]
+features = [
+  "Retro terminal aesthetic with green screen styling",
+  "Light and dark mode with toggle button",
+  "Fully responsive design",
+  "Company website features (landing, products, about, contact)",
+  "Blog with categories and tags",
+  "Portfolio/project showcase",
+  "Documentation layout with sidebar navigation",
+  "Modern monospace typography",
+  "Customizable via config.toml",
+  "SEO optimized",
+  "Multi-language support",
+  "Syntax highlighting",
+  "Custom shortcodes"
+]
+min_version = "0.80.0"
+
+[author]
+  name = "Your Name"
+  homepage = "https://yourwebsite.com"
+
+[original]
+  name = "Terminal"
+  homepage = "https://github.com/yourusername/hugo-terminal-theme"
+  repo = "https://github.com/yourusername/hugo-terminal-theme"

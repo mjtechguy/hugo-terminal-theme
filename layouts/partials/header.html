@@ -1,0 +1,33 @@
+<header class="site-header">
+  <div class="container">
+    <div class="header-content">
+      <!-- Logo / Site Title -->
+      <div class="site-branding">
+        <a href="{{ "/" | relURL }}" class="site-logo">
+          {{ if .Site.Params.logo }}
+            <img src="{{ .Site.Params.logo | relURL }}" alt="{{ .Site.Title }}">
+          {{ else if .Site.Params.logoText }}
+            <span class="logo-text terminal-prompt">{{ .Site.Params.logoText }}</span>
+          {{ else }}
+            <span class="logo-text terminal-prompt">{{ .Site.Title }}</span>
+          {{ end }}
+        </a>
+      </div>
+
+      <!-- Navigation -->
+      {{ partial "nav.html" . }}
+
+      <!-- Theme Toggle -->
+      <div class="header-actions">
+        {{ partial "theme-toggle.html" . }}
+        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

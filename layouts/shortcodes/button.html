@@ -1,0 +1,8 @@
+{{- $text := .Get "text" -}}
+{{- $link := .Get "link" -}}
+{{- $style := .Get "style" | default "" -}}
+{{- $target := .Get "target" | default "_self" -}}
+
+<a href="{{ $link | relURL }}" class="terminal-button {{ $style }}" target="{{ $target }}"{{ if eq $target "_blank" }} rel="noopener noreferrer"{{ end }}>
+  {{ $text }}
+</a>

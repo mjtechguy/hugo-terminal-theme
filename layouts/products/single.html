@@ -1,0 +1,111 @@
+{{ define "main" }}
+<article class="product-single container">
+  <div class="product-layout">
+    <!-- Product Image -->
+    <div class="product-image-section">
+      {{ if .Params.featured_image }}
+        <img src="{{ .Params.featured_image | relURL }}" alt="{{ .Title }}" class="product-main-image">
+      {{ end }}
+
+      {{ if .Params.gallery }}
+        <div class="product-gallery">
+          {{ range .Params.gallery }}
+            <img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy">
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+
+    <!-- Product Info -->
+    <div class="product-info-section">
+      <h1 class="terminal-prompt">{{ .Title }}</h1>
+
+      {{ if .Params.price }}
+        <div class="product-price-display">
+          <span class="price-label">PRICE:</span>
+          <span class="price-value">{{ .Params.price }}</span>
+        </div>
+      {{ end }}
+
+      {{ if .Params.description }}
+        <p class="product-tagline">{{ .Params.description }}</p>
+      {{ end }}
+
+      {{ if .Params.features }}
+        <div class="product-features-box">
+          <h3 class="features-title">Features:</h3>
+          <ul class="features-list">
+            {{ range .Params.features }}
+              <li><span class="bullet">&gt;</span> {{ . }}</li>
+            {{ end }}
+          </ul>
+        </div>
+      {{ end }}
+
+      <!-- CTA Buttons -->
+      <div class="product-actions">
+        {{ if .Params.buyLink }}
+          <a href="{{ .Params.buyLink }}" class="terminal-button primary">Purchase Now</a>
+        {{ end }}
+        {{ if .Params.demoLink }}
+          <a href="{{ .Params.demoLink }}" class="terminal-button">Try Demo</a>
+        {{ end }}
+        <a href="{{ "contact" | relURL }}" class="terminal-button">Contact Sales</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Description -->
+  <div class="product-description-section">
+    <h2 class="section-title terminal-prompt">&gt; Description_</h2>
+    <div class="product-content">
+      {{ .Content }}
+    </div>
+  </div>
+
+  <!-- Specifications -->
+  {{ if .Params.specs }}
+    <div class="product-specs-section">
+      <h2 class="section-title terminal-prompt">&gt; Specifications_</h2>
+      <table class="specs-table">
+        {{ range .Params.specs }}
+          <tr>
+            <th>{{ .name }}</th>
+            <td>{{ .value }}</td>
+          </tr>
+        {{ end }}
+      </table>
+    </div>
+  {{ end }}
+
+  <!-- Related Products -->
+  {{ $related := .Site.RegularPages.Related . | first 3 }}
+  {{ if $related }}
+    <div class="related-products">
+      <h2 class="section-title terminal-prompt">&gt; Related Products_</h2>
+      <div class="products-grid">
+        {{ range $related }}
+          <article class="product-card">
+            {{ if .Params.featured_image }}
+              <div class="product-image">
+                <a href="{{ .Permalink }}">
+                  <img src="{{ .Params.featured_image | relURL }}" alt="{{ .Title }}" loading="lazy">
+                </a>
+              </div>
+            {{ end }}
+            <div class="product-info">
+              <h3 class="product-title">
+                <a href="{{ .Permalink }}">{{ .Title }}</a>
+              </h3>
+              {{ if .Params.price }}
+                <div class="product-price">{{ .Params.price }}</div>
+              {{ end }}
+              <a href="{{ .Permalink }}" class="terminal-button">View</a>
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    </div>
+  {{ end }}
+</article>
+{{ end }}

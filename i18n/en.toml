@@ -1,0 +1,117 @@
+# English translations
+
+[readMore]
+other = "Read more"
+
+[readingTime]
+one = "{{ .Count }} minute read"
+other = "{{ .Count }} minutes read"
+
+[pageNotFound]
+other = "Page not found"
+
+[backToHome]
+other = "Back to home"
+
+[searchPlaceholder]
+other = "Search..."
+
+[recentPosts]
+other = "Recent Posts"
+
+[relatedPosts]
+other = "Related Posts"
+
+[categories]
+other = "Categories"
+
+[tags]
+other = "Tags"
+
+[series]
+other = "Series"
+
+[publishedOn]
+other = "Published on"
+
+[lastModified]
+other = "Last modified"
+
+[by]
+other = "by"
+
+[minute]
+one = "minute"
+other = "minutes"
+
+[prev]
+other = "Previous"
+
+[next]
+other = "Next"
+
+[share]
+other = "Share"
+
+[copyLink]
+other = "Copy link"
+
+[copied]
+other = "Copied!"
+
+[tableOfContents]
+other = "Table of Contents"
+
+[allPosts]
+other = "All Posts"
+
+[viewAll]
+other = "View All"
+
+[contact]
+other = "Contact"
+
+[send]
+other = "Send"
+
+[name]
+other = "Name"
+
+[email]
+other = "Email"
+
+[subject]
+other = "Subject"
+
+[message]
+other = "Message"
+
+[required]
+other = "Required"
+
+[submit]
+other = "Submit"
+
+[price]
+other = "Price"
+
+[buy]
+other = "Buy"
+
+[demo]
+other = "Demo"
+
+[features]
+other = "Features"
+
+[specifications]
+other = "Specifications"
+
+[documentation]
+other = "Documentation"
+
+[download]
+other = "Download"
+
+[version]
+other = "Version"

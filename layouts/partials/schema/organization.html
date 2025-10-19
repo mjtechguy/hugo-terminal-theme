@@ -1,0 +1,54 @@
+{{- /*
+Organization Schema (JSON-LD)
+
+Provides structured data about the organization/company for search engines.
+Include this on the homepage and key pages.
+*/ -}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{ .Site.Title }}",
+  "url": "{{ .Site.BaseURL }}",
+  {{- with .Site.Params.description }}
+  "description": "{{ . }}",
+  {{- end }}
+  {{- with .Site.Params.seo.ogImage }}
+  "logo": {
+    "@type": "ImageObject",
+    "url": "{{ . | absURL }}"
+  },
+  {{- end }}
+  {{- with .Site.Params.contact }}
+    {{- if or .email .phone .address }}
+  "contactPoint": {
+    "@type": "ContactPoint",
+    {{- with .email }}
+    "email": "{{ . }}",
+    {{- end }}
+    {{- with .phone }}
+    "telephone": "{{ . }}",
+    {{- end }}
+    "contactType": "Customer Service"
+  },
+    {{- end }}
+    {{- with .address }}
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{ . }}"
+  },
+    {{- end }}
+  {{- end }}
+  {{- with .Site.Params.social }}
+  "sameAs": [
+    {{- $social := slice -}}
+    {{- with .github }}{{ $social = $social | append (printf "\"%s\"" .) }}{{ end -}}
+    {{- with .twitter }}{{ $social = $social | append (printf "\"%s\"" .) }}{{ end -}}
+    {{- with .linkedin }}{{ $social = $social | append (printf "\"%s\"" .) }}{{ end -}}
+    {{- with .facebook }}{{ $social = $social | append (printf "\"%s\"" .) }}{{ end -}}
+    {{ delimit $social ",\n    " | safeJS }}
+  ]
+  {{- end }}
+}
+</script>

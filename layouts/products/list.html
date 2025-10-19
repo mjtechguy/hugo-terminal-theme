@@ -1,0 +1,58 @@
+{{ define "main" }}
+<div class="products-list container">
+  <header class="products-header">
+    <h1 class="terminal-prompt">&gt; Products_</h1>
+    {{ if .Content }}
+      <div class="products-description">
+        {{ .Content }}
+      </div>
+    {{ end }}
+  </header>
+
+  {{ if .Pages }}
+    <div class="products-grid">
+      {{ range .Pages }}
+        <article class="product-card">
+          {{ if .Params.featured_image }}
+            <div class="product-image">
+              <a href="{{ .Permalink }}">
+                <img src="{{ .Params.featured_image | relURL }}" alt="{{ .Title }}" loading="lazy">
+              </a>
+            </div>
+          {{ end }}
+
+          <div class="product-info">
+            <h2 class="product-title">
+              <a href="{{ .Permalink }}" class="terminal-link">{{ .Title }}</a>
+            </h2>
+
+            {{ if .Params.price }}
+              <div class="product-price">{{ .Params.price }}</div>
+            {{ end }}
+
+            {{ if .Params.description }}
+              <p class="product-description">{{ .Params.description }}</p>
+            {{ else if .Summary }}
+              <p class="product-description">{{ .Summary }}</p>
+            {{ end }}
+
+            {{ if .Params.features }}
+              <ul class="product-features">
+                {{ range first 3 .Params.features }}
+                  <li>{{ . }}</li>
+                {{ end }}
+              </ul>
+            {{ end }}
+
+            <a href="{{ .Permalink }}" class="terminal-button">View Details</a>
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  {{ else }}
+    <div class="no-products">
+      <p class="terminal-prompt">&gt; No products available_</p>
+    </div>
+  {{ end }}
+</div>
+{{ end }}

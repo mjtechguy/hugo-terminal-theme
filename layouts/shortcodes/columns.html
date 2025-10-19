@@ -1,0 +1,32 @@
+{{- $cols := .Get "cols" | default "2" -}}
+{{- $content := .Inner -}}
+
+<div class="columns columns-{{ $cols }}">
+  {{ $content | .Page.RenderString | safeHTML }}
+</div>
+
+<style>
+.columns {
+  display: grid;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.columns-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.columns-3 {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.columns-4 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+@media (max-width: 768px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Products on HighsideAI</title><link>https://example.com/products/</link><description>Recent content in Products on HighsideAI</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 12 Jan 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://example.com/products/index.xml" rel="self" type="application/rss+xml"/><item><title>Retro Theme Pack</title><link>https://example.com/products/retro-theme-pack/</link><pubDate>Fri, 12 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/products/retro-theme-pack/</guid><description>&lt;h2 id="authentic-retro-color-schemes">
+ Authentic Retro Color Schemes
+ &lt;a href="#authentic-retro-color-schemes" class="heading-anchor" aria-label="Link to Authentic Retro Color Schemes">#&lt;/a>
+&lt;/h2>
+&lt;p>Transform your terminal into a vintage computing masterpiece with our curated collection of retro color schemes.&lt;/p>
+&lt;h3 id="whats-included">
+ What&amp;rsquo;s Included
+ &lt;a href="#whats-included" class="heading-anchor" aria-label="Link to What&amp;rsquo;s Included">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="classic-terminals">
+ Classic Terminals
+ &lt;a href="#classic-terminals" class="heading-anchor" aria-label="Link to Classic Terminals">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>VT100 Green&lt;/strong>: The original green phosphor&lt;/li>
+&lt;li>&lt;strong>Amber Monochrome&lt;/strong>: IBM terminal classic&lt;/li>
+&lt;li>&lt;strong>Apple II&lt;/strong>: Green on black Apple heritage&lt;/li>
+&lt;li>&lt;strong>Commodore 64&lt;/strong>: Blue background nostalgia&lt;/li>
+&lt;/ul>
+&lt;h4 id="vintage-computers">
+ Vintage Computers
+ &lt;a href="#vintage-computers" class="heading-anchor" aria-label="Link to Vintage Computers">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>IBM PC&lt;/strong>: Classic DOS colors&lt;/li>
+&lt;li>&lt;strong>Atari 800&lt;/strong>: Retro gaming aesthetics&lt;/li>
+&lt;li>&lt;strong>ZX Spectrum&lt;/strong>: British computing history&lt;/li>
+&lt;li>&lt;strong>Macintosh Plus&lt;/strong>: Early Mac experience&lt;/li>
+&lt;/ul>
+&lt;h4 id="modern-retro">
+ Modern Retro
+ &lt;a href="#modern-retro" class="heading-anchor" aria-label="Link to Modern Retro">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>Cyberpunk&lt;/strong>: Neon green and magenta&lt;/li>
+&lt;li>&lt;strong>Vaporwave&lt;/strong>: Purple and cyan dreams&lt;/li>
+&lt;li>&lt;strong>Outrun&lt;/strong>: Pink and blue synthwave&lt;/li>
+&lt;li>&lt;strong>Matrix&lt;/strong>: Digital rain inspired&lt;/li>
+&lt;/ul>
+&lt;h3 id="easy-installation">
+ Easy Installation
+ &lt;a href="#easy-installation" class="heading-anchor" aria-label="Link to Easy Installation">#&lt;/a>
+&lt;/h3>
+&lt;div class="terminal-box shortcode-terminal">
+ &lt;div class="terminal-header">
+ &lt;span class="terminal-prompt">&amp;gt;_&lt;/span>
+ &lt;/div>
+ &lt;div class="terminal-content">
+ &lt;p>$ git clone &lt;a href="https://github.com/terminalco/retro-themes.git">https://github.com/terminalco/retro-themes.git&lt;/a>
+$ cd retro-themes
+$ ./install.sh&lt;/p></description></item><item><title>Terminal IDE Pro</title><link>https://example.com/products/terminal-ide/</link><pubDate>Wed, 10 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/products/terminal-ide/</guid><description>&lt;h2 id="overview">
+ Overview
+ &lt;a href="#overview" class="heading-anchor" aria-label="Link to Overview">#&lt;/a>
+&lt;/h2>
+&lt;p>Terminal IDE Pro brings the elegance of classic terminal interfaces to modern software development. Built from the ground up for developers who appreciate minimalist design and powerful functionality.&lt;/p>
+&lt;h3 id="why-terminal-ide-pro">
+ Why Terminal IDE Pro?
+ &lt;a href="#why-terminal-ide-pro" class="heading-anchor" aria-label="Link to Why Terminal IDE Pro?">#&lt;/a>
+&lt;/h3>
+&lt;p>In a world of bloated IDEs and resource-heavy editors, Terminal IDE Pro offers a refreshing alternative. It&amp;rsquo;s fast, efficient, and beautiful.&lt;/p>
+&lt;h4 id="key-features">
+ Key Features
+ &lt;a href="#key-features" class="heading-anchor" aria-label="Link to Key Features">#&lt;/a>
+&lt;/h4>
+&lt;p>&lt;strong>Lightning Fast&lt;/strong>&lt;/p></description></item></channel></rss>

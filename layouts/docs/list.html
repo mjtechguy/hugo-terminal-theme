@@ -1,0 +1,59 @@
+{{ define "main" }}
+<div class="docs-layout container">
+  <!-- Sidebar Navigation -->
+  <aside class="docs-sidebar">
+    <nav class="docs-nav" aria-label="Documentation navigation">
+      <h3 class="sidebar-title terminal-prompt">&gt; Docs_</h3>
+      {{ $currentPage := . }}
+      {{ range .Site.Sections }}
+        {{ if eq .Section "docs" }}
+          <ul class="docs-menu">
+            {{ range .Pages.ByWeight }}
+              <li class="docs-menu-item{{ if eq .Permalink $currentPage.Permalink }} active{{ end }}">
+                <a href="{{ .Permalink }}">{{ .Title }}</a>
+                {{ if .Params.subsection }}
+                  <ul class="docs-submenu">
+                    {{ range where $.Site.Pages "Params.section" .Params.subsection }}
+                      <li class="docs-submenu-item{{ if eq .Permalink $currentPage.Permalink }} active{{ end }}">
+                        <a href="{{ .Permalink }}">{{ .Title }}</a>
+                      </li>
+                    {{ end }}
+                  </ul>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ul>
+        {{ end }}
+      {{ end }}
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="docs-content">
+    <h1 class="terminal-prompt">{{ .Title }}</h1>
+
+    {{ if .Content }}
+      <div class="docs-description">
+        {{ .Content }}
+      </div>
+    {{ end }}
+
+    {{ if .Pages }}
+      <div class="docs-list">
+        {{ range .Pages.ByWeight }}
+          <article class="doc-item">
+            <h2 class="doc-title">
+              <a href="{{ .Permalink }}" class="terminal-link">
+                <span class="prompt">&gt;</span> {{ .Title }}
+              </a>
+            </h2>
+            {{ if .Summary }}
+              <p class="doc-summary">{{ .Summary }}</p>
+            {{ end }}
+          </article>
+        {{ end }}
+      </div>
+    {{ end }}
+  </main>
+</div>
+{{ end }}

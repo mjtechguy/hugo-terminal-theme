@@ -1,0 +1,29 @@
+{{- /*
+Get Reading Time
+
+Calculates and returns reading time for content.
+
+Usage:
+  {{ $readingTime := partial "functions/get-reading-time.html" . }}
+  <span>{{ $readingTime }} min read</span>
+
+Parameters:
+  . (Page) - The page to calculate reading time for
+
+Returns: Reading time in minutes (integer)
+*/ -}}
+
+{{- $wordCount := .WordCount -}}
+{{- $wordsPerMinute := 200 -}}
+
+{{- /* Allow site-wide words per minute override */ -}}
+{{- with site.Params.wordsPerMinute -}}
+  {{- $wordsPerMinute = . -}}
+{{- end -}}
+
+{{- $readingTime := math.Round (div (float $wordCount) (float $wordsPerMinute)) -}}
+{{- if lt $readingTime 1 -}}
+  {{- $readingTime = 1 -}}
+{{- end -}}
+
+{{- return $readingTime -}}

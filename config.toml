@@ -1,0 +1,151 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "Terminal Co."
+theme = "terminal"
+
+# Pagination
+[pagination]
+  pagerSize = 10
+
+# Syntax highlighting
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = false
+    hl_Lines = ""
+    lineNoStart = 1
+    lineNos = false
+    lineNumbersInTable = true
+    noClasses = false
+    style = "monokai"
+    tabWidth = 4
+
+[params]
+  # Site description for SEO
+  description = "A retro terminal-styled company website"
+  author = "Terminal Co."
+
+  # Theme colors (can be customized)
+  [params.colors]
+    # Dark mode (default)
+    dark_bg = "#000000"
+    dark_fg = "#00FF00"
+    dark_accent = "#00CC00"
+    # Light mode
+    light_bg = "#FFF8DC"
+    light_fg = "#1A1A1A"
+    light_accent = "#CC8800"
+
+  # Typography
+  [params.fonts]
+    primary = "JetBrains Mono, Fira Code, Consolas, Monaco, monospace"
+    fallback = "monospace"
+
+  # Logo
+  logo = "/images/logo.png"
+  logoText = "TERMINAL_CO"
+
+  # Favicon
+  favicon = "/favicon.ico"
+
+  # Homepage settings
+  [params.hero]
+    enable = true
+    title = "> Welcome to Terminal Co._"
+    subtitle = "Building the future with retro aesthetics"
+    buttonText = "Get Started"
+    buttonLink = "/products/"
+
+  # Features section
+  [params.features]
+    enable = true
+    title = "Our Features"
+
+  # Recent posts on homepage
+  [params.recentPosts]
+    enable = true
+    title = "Latest Updates"
+    count = 3
+
+  # Contact information
+  [params.contact]
+    email = "hello@terminal.co"
+    phone = "+1 (555) 123-4567"
+    address = "123 Terminal Street, Tech City, TC 12345"
+
+  # Social media links
+  [params.social]
+    github = "https://github.com/yourusername"
+    twitter = "https://twitter.com/yourusername"
+    linkedin = "https://linkedin.com/company/yourcompany"
+    email = "mailto:hello@terminal.co"
+
+  # Footer
+  [params.footer]
+    copyright = "© 2024 Terminal Co. All rights reserved."
+    poweredBy = true
+
+  # SEO and Analytics
+  [params.seo]
+    ogImage = "/images/og-image.png"
+    twitterCard = "summary_large_image"
+    twitterSite = "@yourusername"
+
+  # Google Analytics (optional)
+  # googleAnalytics = "UA-XXXXXXXXX-X"
+
+  # Disqus comments (optional)
+  # disqusShortname = "yourshortname"
+
+# Main menu
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "Products"
+  url = "/products/"
+  weight = 2
+
+[[menu.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 3
+
+[[menu.main]]
+  name = "Docs"
+  url = "/docs/"
+  weight = 4
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 5
+
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 6
+
+# Footer menu
+[[menu.footer]]
+  name = "Privacy Policy"
+  url = "/privacy/"
+  weight = 1
+
+[[menu.footer]]
+  name = "Terms of Service"
+  url = "/terms/"
+  weight = 2
+
+[[menu.footer]]
+  name = "Support"
+  url = "/support/"
+  weight = 3
+
+# Taxonomies
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"

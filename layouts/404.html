@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="error-page container">
+  <div class="error-content">
+    <h1 class="error-code terminal-prompt">&gt; ERROR 404_</h1>
+    <p class="error-message">FATAL: Page not found in system memory</p>
+
+    <div class="error-details terminal-box">
+      <p>The requested resource could not be located.</p>
+      <p>Possible causes:</p>
+      <ul>
+        <li>The page has been moved or deleted</li>
+        <li>The URL was typed incorrectly</li>
+        <li>The link is outdated</li>
+      </ul>
+    </div>
+
+    <div class="error-actions">
+      <a href="{{ "/" | relURL }}" class="terminal-button">Return to Home</a>
+      <a href="{{ "search" | relURL }}" class="terminal-button">Search Site</a>
+    </div>
+
+    <div class="error-ascii">
+      <pre>
+   _____ _____ _____
+  | __  |     |  |  |
+  |    -|  |  |     |
+  |__|__|_____|__|__|
+      </pre>
+    </div>
+  </div>
+</div>
+{{ end }}

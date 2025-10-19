@@ -1,0 +1,96 @@
+{{ define "main" }}
+<article class="blog-post container">
+  <header class="post-header">
+    <div class="post-meta">
+      <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+        [{{ .Date.Format "2006-01-02 15:04" }}]
+      </time>
+      {{ if .Params.author }}
+        <span class="post-author">by {{ .Params.author }}</span>
+      {{ end }}
+      {{ if .ReadingTime }}
+        <span class="reading-time">{{ .ReadingTime }} min read</span>
+      {{ end }}
+    </div>
+
+    <h1 class="terminal-prompt">{{ .Title }}</h1>
+
+    {{ if .Params.description }}
+      <p class="post-description">{{ .Params.description }}</p>
+    {{ end }}
+
+    <div class="post-taxonomy">
+      {{ if .Params.categories }}
+        <div class="post-categories">
+          <span class="tax-label">CATEGORIES:</span>
+          {{ range $index, $category := .Params.categories }}
+            {{ if $index }}, {{ end }}
+            <a href="{{ "categories" | relURL }}/{{ $category | urlize }}">{{ $category }}</a>
+          {{ end }}
+        </div>
+      {{ end }}
+
+      {{ if .Params.tags }}
+        <div class="post-tags">
+          <span class="tax-label">TAGS:</span>
+          {{ range .Params.tags }}
+            <a href="{{ "tags" | relURL }}/{{ . | urlize }}" class="tag">#{{ . }}</a>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+  </header>
+
+  {{ if .Params.featured_image }}
+    <div class="post-featured-image">
+      <img src="{{ .Params.featured_image | relURL }}" alt="{{ .Title }}" loading="lazy">
+    </div>
+  {{ end }}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  <footer class="post-footer">
+    <!-- Post navigation -->
+    {{ if or .PrevInSection .NextInSection }}
+      <nav class="post-nav">
+        {{ if .PrevInSection }}
+          <a href="{{ .PrevInSection.Permalink }}" class="nav-prev">
+            <span class="nav-arrow">←</span>
+            <div class="nav-info">
+              <span class="nav-label">Previous</span>
+              <span class="nav-title">{{ .PrevInSection.Title }}</span>
+            </div>
+          </a>
+        {{ end }}
+        {{ if .NextInSection }}
+          <a href="{{ .NextInSection.Permalink }}" class="nav-next">
+            <div class="nav-info">
+              <span class="nav-label">Next</span>
+              <span class="nav-title">{{ .NextInSection.Title }}</span>
+            </div>
+            <span class="nav-arrow">→</span>
+          </a>
+        {{ end }}
+      </nav>
+    {{ end }}
+
+    <!-- Share buttons (optional) -->
+    <div class="post-share">
+      <span class="share-label">SHARE:</span>
+      <a href="https://twitter.com/intent/tweet?text={{ .Title }}&url={{ .Permalink }}"
+         target="_blank" rel="noopener" class="share-button">Twitter</a>
+      <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ .Permalink }}&title={{ .Title }}"
+         target="_blank" rel="noopener" class="share-button">LinkedIn</a>
+    </div>
+
+    <!-- Comments -->
+    {{ if .Site.Config.Services.Disqus.Shortname }}
+      <div class="post-comments">
+        {{ template "_internal/disqus.html" . }}
+      </div>
+    {{ end }}
+  </footer>
+</article>
+{{ end }}

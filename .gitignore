@@ -1,0 +1,31 @@
+# Hugo
+/public/
+/resources/_gen/
+hugo_stats.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.log
+*.tmp
+
+# Node (if using npm for asset processing)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment
+.env
+.env.local
+
+# Internal documentation (development notes)
+internal_docs/

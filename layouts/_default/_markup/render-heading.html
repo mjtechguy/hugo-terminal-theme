@@ -1,0 +1,15 @@
+{{- /*
+Heading Render Hook with Automatic Anchor Links
+
+Adds anchor links to all headings for easy linking to sections.
+
+Features:
+- Automatic ID generation from heading text
+- Clickable anchor icons
+- Accessible aria-labels
+*/ -}}
+
+<h{{ .Level }} id="{{ .Anchor | safeURL }}">
+  {{ .Text | safeHTML }}
+  <a href="#{{ .Anchor | safeURL }}" class="heading-anchor" aria-label="Link to {{ .Text | plainify }}">#</a>
+</h{{ .Level }}>

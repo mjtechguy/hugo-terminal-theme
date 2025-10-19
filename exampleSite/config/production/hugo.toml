@@ -1,0 +1,24 @@
+# Production Environment Configuration
+# Optimizations for production builds
+
+# Disable build drafts and future content
+buildDrafts = false
+buildFuture = false
+
+# Enable minification
+[minify]
+  disableCSS = false
+  disableHTML = false
+  disableJS = false
+  disableJSON = false
+  disableSVG = false
+  disableXML = false
+  minifyOutput = true
+
+  [minify.tdewolff]
+    [minify.tdewolff.html]
+      keepWhitespace = false
+    [minify.tdewolff.css]
+      precision = 0
+    [minify.tdewolff.js]
+      precision = 0

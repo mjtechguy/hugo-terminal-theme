@@ -1,0 +1,39 @@
+{{- $content := .Inner | .Page.RenderString -}}
+<div class="terminal-box shortcode-terminal">
+  <div class="terminal-header">
+    <span class="terminal-prompt">&gt;_</span>
+  </div>
+  <div class="terminal-content">
+    {{ $content | safeHTML }}
+  </div>
+</div>
+
+<style>
+.shortcode-terminal {
+  margin: 1.5rem 0;
+}
+
+.terminal-header {
+  background-color: var(--bg-tertiary);
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.875rem;
+}
+
+.terminal-content {
+  padding: 1rem;
+}
+
+.terminal-content pre {
+  margin: 0;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.terminal-content code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+</style>

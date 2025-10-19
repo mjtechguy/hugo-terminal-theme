@@ -1,0 +1,87 @@
+{{ define "main" }}
+<div class="docs-layout container">
+  <!-- Sidebar Navigation -->
+  <aside class="docs-sidebar">
+    <nav class="docs-nav" aria-label="Documentation navigation">
+      <h3 class="sidebar-title terminal-prompt">&gt; Docs_</h3>
+      {{ $currentPage := . }}
+      {{ $section := .CurrentSection }}
+
+      <ul class="docs-menu">
+        {{ range where .Site.Pages "Section" "docs" }}
+          {{ if eq .Kind "section" }}
+            {{ range .Pages.ByWeight }}
+              <li class="docs-menu-item{{ if eq .Permalink $currentPage.Permalink }} active{{ end }}">
+                <a href="{{ .Permalink }}">{{ .Title }}</a>
+              </li>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+        {{ range where .Site.RegularPages "Section" "docs" }}
+          {{ if not .Parent }}
+            <li class="docs-menu-item{{ if eq .Permalink $currentPage.Permalink }} active{{ end }}">
+              <a href="{{ .Permalink }}">{{ .Title }}</a>
+            </li>
+          {{ end }}
+        {{ end }}
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="docs-content">
+    <article class="doc-article">
+      <header class="doc-header">
+        <h1 class="terminal-prompt">{{ .Title }}</h1>
+        {{ if .Description }}
+          <p class="doc-description">{{ .Description }}</p>
+        {{ end }}
+      </header>
+
+      <!-- Table of Contents -->
+      {{ if and (.Params.toc | default true) (.TableOfContents) }}
+        <aside class="doc-toc">
+          <h4 class="toc-title">Table of Contents</h4>
+          {{ .TableOfContents }}
+        </aside>
+      {{ end }}
+
+      <div class="doc-body">
+        {{ .Content }}
+      </div>
+
+      <footer class="doc-footer">
+        <!-- Doc navigation -->
+        {{ if or .PrevInSection .NextInSection }}
+          <nav class="doc-nav">
+            {{ if .PrevInSection }}
+              <a href="{{ .PrevInSection.Permalink }}" class="doc-nav-prev">
+                <span class="nav-arrow">←</span>
+                <div class="nav-info">
+                  <span class="nav-label">Previous</span>
+                  <span class="nav-title">{{ .PrevInSection.Title }}</span>
+                </div>
+              </a>
+            {{ end }}
+            {{ if .NextInSection }}
+              <a href="{{ .NextInSection.Permalink }}" class="doc-nav-next">
+                <div class="nav-info">
+                  <span class="nav-label">Next</span>
+                  <span class="nav-title">{{ .NextInSection.Title }}</span>
+                </div>
+                <span class="nav-arrow">→</span>
+              </a>
+            {{ end }}
+          </nav>
+        {{ end }}
+
+        <div class="doc-meta">
+          {{ if not .Date.IsZero }}
+            <p>Last updated: {{ .Date.Format "2006-01-02" }}</p>
+          {{ end }}
+        </div>
+      </footer>
+    </article>
+  </main>
+</div>
+{{ end }}

@@ -1,0 +1,154 @@
+baseURL = "https://example.com/"
+languageCode = "en-us"
+title = "HighsideAI"
+theme = "terminal"
+
+# Pagination
+[pagination]
+  pagerSize = 6
+
+# Syntax highlighting
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = false
+    hl_Lines = ""
+    lineNoStart = 1
+    lineNos = false
+    lineNumbersInTable = true
+    noClasses = false
+    style = "monokai"
+    tabWidth = 4
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  # Site description for SEO
+  description = "Terminal Co. - Bringing retro terminal aesthetics to modern computing solutions"
+  author = "Terminal Co."
+
+  # Theme colors (customize as needed)
+  [params.colors]
+    # Dark mode (default - Green Terminal)
+    dark_bg = "#000000"
+    dark_fg = "#00FF00"
+    dark_accent = "#00CC00"
+    # Light mode (Amber Terminal)
+    light_bg = "#FFF8DC"
+    light_fg = "#1A1A1A"
+    light_accent = "#CC8800"
+
+  # Typography
+  [params.fonts]
+    primary = "JetBrains Mono, Fira Code, Consolas, Monaco, monospace"
+
+  # Logo
+  logoText = "TERMINAL_CO"
+
+  # Homepage settings
+  [params.hero]
+    enable = true
+    title = "> Welcome to Terminal Co._"
+    subtitle = "Retro aesthetics meet modern technology"
+    buttonText = "Explore Products"
+    buttonLink = "/products/"
+
+  # Features section
+  [params.features]
+    enable = true
+    title = "> Our Features_"
+
+  # Recent posts on homepage
+  [params.recentPosts]
+    enable = true
+    title = "> Latest Updates_"
+    count = 3
+
+  # Blog settings
+  [params.blog]
+    # Card width: 2, 3, or 4 cards per row (default: 3)
+    cardWidth = 3
+    # Image aspect ratio: 1x1, 3x2, 4x3, 16x9, 21x9, 2x3, 3x4 (default: "16x9")
+    imageAspectRatio = "16x9"
+    # Show featured images on cards (default: true)
+    showImage = true
+    # Show post excerpt on cards (default: true)
+    showExcerpt = true
+
+  # Contact information
+  [params.contact]
+    email = "hello@terminalco.dev"
+    phone = "+1 (555) 123-4567"
+    address = "123 Terminal Street, Silicon Valley, CA 94000"
+
+  # Social media links
+  [params.social]
+    github = "https://github.com/yourusername"
+    twitter = "https://twitter.com/terminalco"
+    linkedin = "https://linkedin.com/company/terminalco"
+    email = "mailto:hello@terminalco.dev"
+
+  # Footer
+  [params.footer]
+    copyright = "© 2024 Terminal Co. All rights reserved."
+    poweredBy = true
+
+  # SEO
+  [params.seo]
+    ogImage = "/images/og-image.png"
+    twitterCard = "summary_large_image"
+    twitterSite = "@terminalco"
+
+# Main menu
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "Products"
+  url = "/products/"
+  weight = 2
+
+[[menu.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 3
+
+[[menu.main]]
+  name = "Docs"
+  url = "/docs/"
+  weight = 4
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 5
+
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 6
+
+# Footer menu
+[[menu.footer]]
+  name = "Privacy Policy"
+  url = "/privacy/"
+  weight = 1
+
+[[menu.footer]]
+  name = "Terms of Service"
+  url = "/terms/"
+  weight = 2
+
+[[menu.footer]]
+  name = "Support"
+  url = "/support/"
+  weight = 3
+
+# Taxonomies
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"

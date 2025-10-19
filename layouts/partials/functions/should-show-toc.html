@@ -1,0 +1,45 @@
+{{- /*
+Should Show Table of Contents
+
+Determines if a page should display a table of contents.
+
+Usage:
+  {{ if partial "functions/should-show-toc.html" . }}
+    {{ .TableOfContents }}
+  {{ end }}
+
+Parameters:
+  . (Page) - The page to check
+
+Returns: Boolean (true/false)
+*/ -}}
+
+{{- $shouldShow := false -}}
+
+{{- /* Check page-level TOC setting */ -}}
+{{- if isset .Params "toc" -}}
+  {{- $shouldShow = .Params.toc -}}
+{{- else -}}
+  {{- /* Check site-level default for this section */ -}}
+  {{- if eq .Section "docs" -}}
+    {{- $shouldShow = true -}}
+  {{- else if eq .Section "blog" -}}
+    {{- with site.Params.blog.showTOC -}}
+      {{- $shouldShow = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Only show if there are enough headings */ -}}
+{{- if $shouldShow -}}
+  {{- $minHeadings := 3 -}}
+  {{- with site.Params.toc.minHeadings -}}
+    {{- $minHeadings = . -}}
+  {{- end -}}
+  {{- $headingCount := len (findRE "<h[2-4]" .Content) -}}
+  {{- if lt $headingCount $minHeadings -}}
+    {{- $shouldShow = false -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $shouldShow -}}

@@ -1,0 +1,78 @@
+# Theme Parameters
+# All theme-specific configuration
+
+# Site description for SEO
+description = "Terminal Co. - Bringing retro terminal aesthetics to modern computing solutions"
+author = "Terminal Co."
+
+# Logo
+logoText = "TERMINAL_CO"
+
+# Theme colors (customize as needed)
+[colors]
+  # Dark mode (default - Green Terminal)
+  dark_bg = "#000000"
+  dark_fg = "#00FF00"
+  dark_accent = "#00CC00"
+  # Light mode (Amber Terminal)
+  light_bg = "#FFF8DC"
+  light_fg = "#1A1A1A"
+  light_accent = "#CC8800"
+
+# Typography
+[fonts]
+  primary = "JetBrains Mono, Fira Code, Consolas, Monaco, monospace"
+
+# Homepage settings
+[hero]
+  enable = true
+  title = "> Welcome to Terminal Co._"
+  subtitle = "Retro aesthetics meet modern technology"
+  buttonText = "Explore Products"
+  buttonLink = "/products/"
+
+# Features section
+[features]
+  enable = true
+  title = "> Our Features_"
+
+# Recent posts on homepage
+[recentPosts]
+  enable = true
+  title = "> Latest Updates_"
+  count = 3
+
+# Blog settings
+[blog]
+  # Card width: 2, 3, or 4 cards per row (default: 3)
+  cardWidth = 3
+  # Image aspect ratio: 1x1, 3x2, 4x3, 16x9, 21x9, 2x3, 3x4 (default: "16x9")
+  imageAspectRatio = "16x9"
+  # Show featured images on cards (default: true)
+  showImage = true
+  # Show post excerpt on cards (default: true)
+  showExcerpt = true
+
+# Contact information
+[contact]
+  email = "hello@terminalco.dev"
+  phone = "+1 (555) 123-4567"
+  address = "123 Terminal Street, Silicon Valley, CA 94000"
+
+# Social media links
+[social]
+  github = "https://github.com/yourusername"
+  twitter = "https://twitter.com/terminalco"
+  linkedin = "https://linkedin.com/company/terminalco"
+  email = "mailto:hello@terminalco.dev"
+
+# Footer
+[footer]
+  copyright = "© 2024 Terminal Co. All rights reserved."
+  poweredBy = true
+
+# SEO
+[seo]
+  ogImage = "/images/og-image.png"
+  twitterCard = "summary_large_image"
+  twitterSite = "@terminalco"

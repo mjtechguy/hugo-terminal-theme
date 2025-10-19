@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Terminal Co. - Home on HighsideAI</title><link>https://example.com/</link><description>Recent content in Terminal Co. - Home on HighsideAI</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 25 Jan 2024 09:00:00 +0000</lastBuildDate><atom:link href="https://example.com/index.xml" rel="self" type="application/rss+xml"/><item><title>Getting Started</title><link>https://example.com/docs/getting-started/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/docs/getting-started/</guid><description>&lt;h2 id="welcome-to-terminal-co">
+ Welcome to Terminal Co.
+ &lt;a href="#welcome-to-terminal-co" class="heading-anchor" aria-label="Link to Welcome to Terminal Co.">#&lt;/a>
+&lt;/h2>
+&lt;p>This guide will help you get started with our products and services.&lt;/p>
+&lt;h3 id="installation">
+ Installation
+ &lt;a href="#installation" class="heading-anchor" aria-label="Link to Installation">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="terminal-ide-pro">
+ Terminal IDE Pro
+ &lt;a href="#terminal-ide-pro" class="heading-anchor" aria-label="Link to Terminal IDE Pro">#&lt;/a>
+&lt;/h4>
+&lt;p>&lt;strong>macOS/Linux:&lt;/strong>&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">curl -fsSL https://get.terminalco.dev &lt;span class="p">|&lt;/span> sh
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>&lt;strong>Windows:&lt;/strong>&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-powershell" data-lang="powershell">&lt;span class="line">&lt;span class="cl">&lt;span class="nb">iwr &lt;/span>&lt;span class="n">-useb&lt;/span> &lt;span class="n">https&lt;/span>&lt;span class="err">:&lt;/span>&lt;span class="p">//&lt;/span>&lt;span class="n">get&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="py">terminalco&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="n">dev&lt;/span>&lt;span class="p">/&lt;/span>&lt;span class="n">install&lt;/span>&lt;span class="p">.&lt;/span>&lt;span class="py">ps1&lt;/span> &lt;span class="p">|&lt;/span> &lt;span class="nb">iex
+&lt;/span>&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="verify-installation">
+ Verify Installation
+ &lt;a href="#verify-installation" class="heading-anchor" aria-label="Link to Verify Installation">#&lt;/a>
+&lt;/h4>
+&lt;div class="terminal-box shortcode-terminal">
+ &lt;div class="terminal-header">
+ &lt;span class="terminal-prompt">&amp;gt;_&lt;/span>
+ &lt;/div>
+ &lt;div class="terminal-content">
+ $ terminal-ide &amp;ndash;version
+Terminal IDE Pro v2.0.0
+ &lt;/div>
+&lt;/div>
+
+&lt;style>
+.shortcode-terminal {
+ margin: 1.5rem 0;
+}
+
+.terminal-header {
+ background-color: var(--bg-tertiary);
+ padding: 0.5rem 1rem;
+ border-bottom: 1px solid var(--border-color);
+ font-size: 0.875rem;
+}
+
+.terminal-content {
+ padding: 1rem;
+}
+
+.terminal-content pre {
+ margin: 0;
+ background: none;
+ border: none;
+ padding: 0;
+}
+
+.terminal-content code {
+ background: none;
+ border: none;
+ padding: 0;
+}
+&lt;/style>
+
+&lt;h3 id="first-steps">
+ First Steps
+ &lt;a href="#first-steps" class="heading-anchor" aria-label="Link to First Steps">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="1-launch-the-ide">
+ 1. Launch the IDE
+ &lt;a href="#1-launch-the-ide" class="heading-anchor" aria-label="Link to 1. Launch the IDE">#&lt;/a>
+&lt;/h4>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-bash" data-lang="bash">&lt;span class="line">&lt;span class="cl">terminal-ide
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;h4 id="2-configure-your-preferences">
+ 2. Configure Your Preferences
+ &lt;a href="#2-configure-your-preferences" class="heading-anchor" aria-label="Link to 2. Configure Your Preferences">#&lt;/a>
+&lt;/h4>
+&lt;p>Press &lt;code>Ctrl+,&lt;/code> to open settings, or:&lt;/p></description></item><item><title>The Retro Computing Renaissance</title><link>https://example.com/blog/retro-computing-renaissance/</link><pubDate>Thu, 25 Jan 2024 09:00:00 +0000</pubDate><guid>https://example.com/blog/retro-computing-renaissance/</guid><description>&lt;h2 id="a-return-to-simplicity">
+ A Return to Simplicity
+ &lt;a href="#a-return-to-simplicity" class="heading-anchor" aria-label="Link to A Return to Simplicity">#&lt;/a>
+&lt;/h2>
+&lt;p>The tech industry is experiencing a fascinating trend: developers are embracing retro terminal aesthetics in their modern workflows.&lt;/p>
+&lt;h3 id="the-appeal-of-retro">
+ The Appeal of Retro
+ &lt;a href="#the-appeal-of-retro" class="heading-anchor" aria-label="Link to The Appeal of Retro">#&lt;/a>
+&lt;/h3>
+&lt;p>What makes vintage terminal interfaces so compelling?&lt;/p>
+&lt;h4 id="nostalgia-factor">
+ Nostalgia Factor
+ &lt;a href="#nostalgia-factor" class="heading-anchor" aria-label="Link to Nostalgia Factor">#&lt;/a>
+&lt;/h4>
+&lt;p>For many developers, green-on-black terminals evoke memories of:&lt;/p>
+&lt;ul>
+&lt;li>Early programming experiences&lt;/li>
+&lt;li>Classic computer labs&lt;/li>
+&lt;li>The golden age of computing&lt;/li>
+&lt;/ul>
+&lt;h4 id="focus-and-minimalism">
+ Focus and Minimalism
+ &lt;a href="#focus-and-minimalism" class="heading-anchor" aria-label="Link to Focus and Minimalism">#&lt;/a>
+&lt;/h4>
+&lt;div class="alert alert-info">&lt;div class="alert-title">
+ &lt;span class="alert-icon">ℹ&lt;/span>
+ Less is More
+ &lt;/div>&lt;div class="alert-content">
+ Terminal interfaces eliminate visual clutter, allowing developers to focus on what matters: the code.
+ &lt;/div>
+&lt;/div>
+
+&lt;style>
+.alert {
+ border: 2px solid var(--border-color);
+ padding: 1rem;
+ margin: 1.5rem 0;
+ background-color: var(--bg-secondary);
+}
+
+.alert-title {
+ font-weight: 700;
+ margin-bottom: 0.5rem;
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ color: var(--accent);
+}
+
+.alert-icon {
+ font-size: 1.25rem;
+}
+
+.alert-content {
+ color: var(--fg-secondary);
+}
+
+.alert-warning {
+ border-color: #FFD700;
+}
+
+.alert-warning .alert-title {
+ color: #FFD700;
+}
+
+.alert-error {
+ border-color: #FF4444;
+}
+
+.alert-error .alert-title {
+ color: #FF4444;
+}
+
+.alert-success {
+ border-color: #00FF00;
+}
+
+.alert-success .alert-title {
+ color: #00FF00;
+}
+
+.alert-info {
+ border-color: var(--accent);
+}
+&lt;/style>
+
+&lt;h3 id="modern-implementation">
+ Modern Implementation
+ &lt;a href="#modern-implementation" class="heading-anchor" aria-label="Link to Modern Implementation">#&lt;/a>
+&lt;/h3>
+&lt;p>Today&amp;rsquo;s retro-inspired tools combine vintage aesthetics with modern features:&lt;/p></description></item><item><title>Building Beautiful Terminal Interfaces</title><link>https://example.com/blog/building-terminal-interfaces/</link><pubDate>Sat, 20 Jan 2024 14:30:00 +0000</pubDate><guid>https://example.com/blog/building-terminal-interfaces/</guid><description>&lt;h2 id="the-art-of-terminal-design">
+ The Art of Terminal Design
+ &lt;a href="#the-art-of-terminal-design" class="heading-anchor" aria-label="Link to The Art of Terminal Design">#&lt;/a>
+&lt;/h2>
+&lt;p>Terminal interfaces have a unique charm that combines functionality with minimalist aesthetics. In this post, we&amp;rsquo;ll explore best practices for building beautiful terminal UIs.&lt;/p>
+&lt;h3 id="why-terminal-interfaces">
+ Why Terminal Interfaces?
+ &lt;a href="#why-terminal-interfaces" class="heading-anchor" aria-label="Link to Why Terminal Interfaces?">#&lt;/a>
+&lt;/h3>
+&lt;p>Terminal interfaces offer several advantages:&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>Efficiency&lt;/strong>: Keyboard-driven workflows are faster&lt;/li>
+&lt;li>&lt;strong>Accessibility&lt;/strong>: Works on any system with a shell&lt;/li>
+&lt;li>&lt;strong>Scriptability&lt;/strong>: Easy to automate&lt;/li>
+&lt;li>&lt;strong>Resource-Light&lt;/strong>: Minimal system requirements&lt;/li>
+&lt;/ol>
+&lt;h3 id="design-principles">
+ Design Principles
+ &lt;a href="#design-principles" class="heading-anchor" aria-label="Link to Design Principles">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="1-clarity-first">
+ 1. Clarity First
+ &lt;a href="#1-clarity-first" class="heading-anchor" aria-label="Link to 1. Clarity First">#&lt;/a>
+&lt;/h4>
+&lt;p>Your interface should be immediately understandable:&lt;/p></description></item><item><title>Welcome to Terminal Co.</title><link>https://example.com/blog/welcome-to-terminal/</link><pubDate>Mon, 15 Jan 2024 10:00:00 +0000</pubDate><guid>https://example.com/blog/welcome-to-terminal/</guid><description>&lt;h2 id="welcome-to-the-future-of-retro-computing">
+ Welcome to the Future of Retro Computing
+ &lt;a href="#welcome-to-the-future-of-retro-computing" class="heading-anchor" aria-label="Link to Welcome to the Future of Retro Computing">#&lt;/a>
+&lt;/h2>
+&lt;p>We&amp;rsquo;re excited to announce the launch of Terminal Co., a company dedicated to bringing the aesthetic charm of vintage terminal interfaces to modern computing solutions.&lt;/p>
+&lt;h3 id="our-mission">
+ Our Mission
+ &lt;a href="#our-mission" class="heading-anchor" aria-label="Link to Our Mission">#&lt;/a>
+&lt;/h3>
+&lt;blockquote>
+&lt;p>To bridge the gap between the elegant simplicity of classic terminal design and the powerful capabilities of modern technology.&lt;/p></description></item><item><title>Retro Theme Pack</title><link>https://example.com/products/retro-theme-pack/</link><pubDate>Fri, 12 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/products/retro-theme-pack/</guid><description>&lt;h2 id="authentic-retro-color-schemes">
+ Authentic Retro Color Schemes
+ &lt;a href="#authentic-retro-color-schemes" class="heading-anchor" aria-label="Link to Authentic Retro Color Schemes">#&lt;/a>
+&lt;/h2>
+&lt;p>Transform your terminal into a vintage computing masterpiece with our curated collection of retro color schemes.&lt;/p>
+&lt;h3 id="whats-included">
+ What&amp;rsquo;s Included
+ &lt;a href="#whats-included" class="heading-anchor" aria-label="Link to What&amp;rsquo;s Included">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="classic-terminals">
+ Classic Terminals
+ &lt;a href="#classic-terminals" class="heading-anchor" aria-label="Link to Classic Terminals">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>VT100 Green&lt;/strong>: The original green phosphor&lt;/li>
+&lt;li>&lt;strong>Amber Monochrome&lt;/strong>: IBM terminal classic&lt;/li>
+&lt;li>&lt;strong>Apple II&lt;/strong>: Green on black Apple heritage&lt;/li>
+&lt;li>&lt;strong>Commodore 64&lt;/strong>: Blue background nostalgia&lt;/li>
+&lt;/ul>
+&lt;h4 id="vintage-computers">
+ Vintage Computers
+ &lt;a href="#vintage-computers" class="heading-anchor" aria-label="Link to Vintage Computers">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>IBM PC&lt;/strong>: Classic DOS colors&lt;/li>
+&lt;li>&lt;strong>Atari 800&lt;/strong>: Retro gaming aesthetics&lt;/li>
+&lt;li>&lt;strong>ZX Spectrum&lt;/strong>: British computing history&lt;/li>
+&lt;li>&lt;strong>Macintosh Plus&lt;/strong>: Early Mac experience&lt;/li>
+&lt;/ul>
+&lt;h4 id="modern-retro">
+ Modern Retro
+ &lt;a href="#modern-retro" class="heading-anchor" aria-label="Link to Modern Retro">#&lt;/a>
+&lt;/h4>
+&lt;ul>
+&lt;li>&lt;strong>Cyberpunk&lt;/strong>: Neon green and magenta&lt;/li>
+&lt;li>&lt;strong>Vaporwave&lt;/strong>: Purple and cyan dreams&lt;/li>
+&lt;li>&lt;strong>Outrun&lt;/strong>: Pink and blue synthwave&lt;/li>
+&lt;li>&lt;strong>Matrix&lt;/strong>: Digital rain inspired&lt;/li>
+&lt;/ul>
+&lt;h3 id="easy-installation">
+ Easy Installation
+ &lt;a href="#easy-installation" class="heading-anchor" aria-label="Link to Easy Installation">#&lt;/a>
+&lt;/h3>
+&lt;div class="terminal-box shortcode-terminal">
+ &lt;div class="terminal-header">
+ &lt;span class="terminal-prompt">&amp;gt;_&lt;/span>
+ &lt;/div>
+ &lt;div class="terminal-content">
+ &lt;p>$ git clone &lt;a href="https://github.com/terminalco/retro-themes.git">https://github.com/terminalco/retro-themes.git&lt;/a>
+$ cd retro-themes
+$ ./install.sh&lt;/p></description></item><item><title>Terminal IDE Pro</title><link>https://example.com/products/terminal-ide/</link><pubDate>Wed, 10 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/products/terminal-ide/</guid><description>&lt;h2 id="overview">
+ Overview
+ &lt;a href="#overview" class="heading-anchor" aria-label="Link to Overview">#&lt;/a>
+&lt;/h2>
+&lt;p>Terminal IDE Pro brings the elegance of classic terminal interfaces to modern software development. Built from the ground up for developers who appreciate minimalist design and powerful functionality.&lt;/p>
+&lt;h3 id="why-terminal-ide-pro">
+ Why Terminal IDE Pro?
+ &lt;a href="#why-terminal-ide-pro" class="heading-anchor" aria-label="Link to Why Terminal IDE Pro?">#&lt;/a>
+&lt;/h3>
+&lt;p>In a world of bloated IDEs and resource-heavy editors, Terminal IDE Pro offers a refreshing alternative. It&amp;rsquo;s fast, efficient, and beautiful.&lt;/p>
+&lt;h4 id="key-features">
+ Key Features
+ &lt;a href="#key-features" class="heading-anchor" aria-label="Link to Key Features">#&lt;/a>
+&lt;/h4>
+&lt;p>&lt;strong>Lightning Fast&lt;/strong>&lt;/p></description></item><item><title>About Terminal Co.</title><link>https://example.com/page/about/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/page/about/</guid><description>&lt;h2 id="our-story">
+ Our Story
+ &lt;a href="#our-story" class="heading-anchor" aria-label="Link to Our Story">#&lt;/a>
+&lt;/h2>
+&lt;p>Terminal Co. was founded in 2024 by a group of developers who believed that software could be both powerful and beautiful, without sacrificing simplicity.&lt;/p>
+&lt;h3 id="mission">
+ Mission
+ &lt;a href="#mission" class="heading-anchor" aria-label="Link to Mission">#&lt;/a>
+&lt;/h3>
+&lt;blockquote>
+&lt;p>To create development tools that honor the elegance of classic computing while embracing modern technology.&lt;/p>&lt;/blockquote>
+&lt;h3 id="values">
+ Values
+ &lt;a href="#values" class="heading-anchor" aria-label="Link to Values">#&lt;/a>
+&lt;/h3>
+&lt;p>&lt;strong>Simplicity&lt;/strong>
+We believe in doing one thing well. Our tools are focused, efficient, and free of bloat.&lt;/p></description></item><item><title>Contact Us</title><link>https://example.com/page/contact/</link><pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate><guid>https://example.com/page/contact/</guid><description>&lt;p>We&amp;rsquo;d love to hear from you! Whether you have questions, feedback, or just want to say hello, drop us a message.&lt;/p>
+&lt;h2 id="office-hours">
+ Office Hours
+ &lt;a href="#office-hours" class="heading-anchor" aria-label="Link to Office Hours">#&lt;/a>
+&lt;/h2>
+&lt;p>Monday - Friday: 9:00 AM - 5:00 PM PST&lt;/p>
+&lt;h2 id="response-time">
+ Response Time
+ &lt;a href="#response-time" class="heading-anchor" aria-label="Link to Response Time">#&lt;/a>
+&lt;/h2>
+&lt;p>We typically respond within 24 hours during business days.&lt;/p></description></item></channel></rss>

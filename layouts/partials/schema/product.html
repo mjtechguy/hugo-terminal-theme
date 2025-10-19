@@ -1,0 +1,52 @@
+{{- /*
+Product Schema (JSON-LD)
+
+Provides structured data for product pages.
+Include this on product pages for rich snippets in search results.
+*/ -}}
+
+{{- if .IsPage -}}
+{{- if eq .Type "products" -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "{{ .Title }}",
+  "url": "{{ .Permalink }}",
+  {{- with .Description }}
+  "description": "{{ . }}",
+  {{- else }}
+  "description": "{{ .Summary | plainify | truncate 200 }}",
+  {{- end }}
+  {{- with .Params.featured_image }}
+  "image": "{{ . | absURL }}",
+  {{- end }}
+  {{- with .Params.price }}
+  "offers": {
+    "@type": "Offer",
+    "price": "{{ . | replaceRE "[^0-9.]" "" }}",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "{{ $.Permalink }}"
+  },
+  {{- end }}
+  {{- with .Params.features }}
+  "additionalProperty": [
+    {{- range $index, $feature := . -}}
+    {{- if $index }},{{ end }}
+    {
+      "@type": "PropertyValue",
+      "name": "Feature",
+      "value": "{{ $feature }}"
+    }
+    {{- end }}
+  ],
+  {{- end }}
+  "brand": {
+    "@type": "Brand",
+    "name": "{{ .Site.Title }}"
+  }
+}
+</script>
+{{- end -}}
+{{- end -}}

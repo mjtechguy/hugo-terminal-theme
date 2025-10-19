@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Development on HighsideAI</title><link>https://example.com/categories/development/</link><description>Recent content in Development on HighsideAI</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 20 Jan 2024 14:30:00 +0000</lastBuildDate><atom:link href="https://example.com/categories/development/index.xml" rel="self" type="application/rss+xml"/><item><title>Building Beautiful Terminal Interfaces</title><link>https://example.com/blog/building-terminal-interfaces/</link><pubDate>Sat, 20 Jan 2024 14:30:00 +0000</pubDate><guid>https://example.com/blog/building-terminal-interfaces/</guid><description>&lt;h2 id="the-art-of-terminal-design">
+ The Art of Terminal Design
+ &lt;a href="#the-art-of-terminal-design" class="heading-anchor" aria-label="Link to The Art of Terminal Design">#&lt;/a>
+&lt;/h2>
+&lt;p>Terminal interfaces have a unique charm that combines functionality with minimalist aesthetics. In this post, we&amp;rsquo;ll explore best practices for building beautiful terminal UIs.&lt;/p>
+&lt;h3 id="why-terminal-interfaces">
+ Why Terminal Interfaces?
+ &lt;a href="#why-terminal-interfaces" class="heading-anchor" aria-label="Link to Why Terminal Interfaces?">#&lt;/a>
+&lt;/h3>
+&lt;p>Terminal interfaces offer several advantages:&lt;/p>
+&lt;ol>
+&lt;li>&lt;strong>Efficiency&lt;/strong>: Keyboard-driven workflows are faster&lt;/li>
+&lt;li>&lt;strong>Accessibility&lt;/strong>: Works on any system with a shell&lt;/li>
+&lt;li>&lt;strong>Scriptability&lt;/strong>: Easy to automate&lt;/li>
+&lt;li>&lt;strong>Resource-Light&lt;/strong>: Minimal system requirements&lt;/li>
+&lt;/ol>
+&lt;h3 id="design-principles">
+ Design Principles
+ &lt;a href="#design-principles" class="heading-anchor" aria-label="Link to Design Principles">#&lt;/a>
+&lt;/h3>
+&lt;h4 id="1-clarity-first">
+ 1. Clarity First
+ &lt;a href="#1-clarity-first" class="heading-anchor" aria-label="Link to 1. Clarity First">#&lt;/a>
+&lt;/h4>
+&lt;p>Your interface should be immediately understandable:&lt;/p></description></item></channel></rss>

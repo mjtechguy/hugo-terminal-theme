@@ -1,0 +1,18 @@
+# Development Environment Configuration
+# Overrides for local development
+
+# Use localhost for development
+baseURL = "http://localhost:1313/"
+
+# Enable build drafts and future content
+buildDrafts = true
+buildFuture = true
+
+# Disable minification for easier debugging
+[minify]
+  disableCSS = true
+  disableHTML = true
+  disableJS = true
+  disableJSON = false
+  disableSVG = false
+  disableXML = false

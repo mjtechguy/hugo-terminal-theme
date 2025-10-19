@@ -1,0 +1,119 @@
+{{ define "main" }}
+<!-- Hero Section -->
+{{ if .Site.Params.hero.enable }}
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title terminal-cursor">{{ .Site.Params.hero.title }}</h1>
+      {{ if .Site.Params.hero.subtitle }}
+        <p class="hero-subtitle">{{ .Site.Params.hero.subtitle }}</p>
+      {{ end }}
+      {{ if .Site.Params.hero.buttonText }}
+        <a href="{{ .Site.Params.hero.buttonLink | relURL }}" class="hero-button terminal-button">
+          {{ .Site.Params.hero.buttonText }}
+        </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- Features Section -->
+{{ if .Site.Params.features.enable }}
+<section class="features">
+  <div class="container">
+    <h2 class="section-title terminal-prompt">{{ .Site.Params.features.title | default "Features" }}</h2>
+    <div class="features-grid">
+      {{ range where .Site.Pages "Section" "features" }}
+        <div class="feature-card">
+          {{ if .Params.icon }}
+            <div class="feature-icon">{{ .Params.icon }}</div>
+          {{ end }}
+          <h3 class="feature-title">{{ .Title }}</h3>
+          <p class="feature-description">{{ .Summary }}</p>
+        </div>
+      {{ end }}
+
+      <!-- Default features if no feature pages exist -->
+      {{ if not (where .Site.Pages "Section" "features") }}
+        <div class="feature-card">
+          <div class="feature-icon">▶</div>
+          <h3 class="feature-title">Fast Performance</h3>
+          <p class="feature-description">Optimized for speed and efficiency</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">●</div>
+          <h3 class="feature-title">Responsive Design</h3>
+          <p class="feature-description">Works seamlessly on all devices</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">■</div>
+          <h3 class="feature-title">Easy to Customize</h3>
+          <p class="feature-description">Flexible configuration options</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">◆</div>
+          <h3 class="feature-title">SEO Optimized</h3>
+          <p class="feature-description">Built with search engines in mind</p>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<!-- Recent Blog Posts -->
+{{ if .Site.Params.recentPosts.enable }}
+{{ $posts := where .Site.RegularPages "Section" "blog" | first (.Site.Params.recentPosts.count | default 3) }}
+{{ if $posts }}
+<section class="recent-posts">
+  <div class="container">
+    <h2 class="section-title terminal-prompt">{{ .Site.Params.recentPosts.title | default "Latest Updates" }}</h2>
+    <div class="posts-grid">
+      {{ range $posts }}
+        <article class="post-card">
+          <time datetime="{{ .Date.Format "2006-01-02" }}" class="post-date">
+            {{ .Date.Format "2006-01-02" }}
+          </time>
+          <h3 class="post-title">
+            <a href="{{ .Permalink }}" class="terminal-link">
+              <span class="prompt">&gt;</span> {{ .Title }}
+            </a>
+          </h3>
+          {{ if .Params.description }}
+            <p class="post-summary">{{ .Params.description }}</p>
+          {{ else if .Summary }}
+            <p class="post-summary">{{ .Summary }}</p>
+          {{ end }}
+          <a href="{{ .Permalink }}" class="read-more">Read more →</a>
+        </article>
+      {{ end }}
+    </div>
+    <div class="view-all">
+      <a href="{{ "blog" | relURL }}" class="terminal-button">View All Posts</a>
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
+
+<!-- Homepage Content -->
+{{ if .Content }}
+<section class="home-content">
+  <div class="container">
+    {{ .Content }}
+  </div>
+</section>
+{{ end }}
+
+<!-- Call to Action -->
+<section class="cta">
+  <div class="container">
+    <div class="cta-content">
+      <h2 class="cta-title terminal-prompt">&gt; Ready to get started?_</h2>
+      <p class="cta-subtitle">Join us and experience the retro future</p>
+      <a href="{{ "contact" | relURL }}" class="terminal-button cta-button">Contact Us</a>
+    </div>
+  </div>
+</section>
+{{ end }}

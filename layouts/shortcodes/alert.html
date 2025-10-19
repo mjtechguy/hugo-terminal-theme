@@ -1,0 +1,74 @@
+{{- $type := .Get "type" | default "info" -}}
+{{- $title := .Get "title" -}}
+{{- $content := .Inner -}}
+
+<div class="alert alert-{{ $type }}">
+  {{- if $title -}}
+    <div class="alert-title">
+      <span class="alert-icon">
+        {{- if eq $type "warning" -}}⚠{{- end -}}
+        {{- if eq $type "error" -}}✗{{- end -}}
+        {{- if eq $type "success" -}}✓{{- end -}}
+        {{- if eq $type "info" -}}ℹ{{- end -}}
+      </span>
+      {{ $title }}
+    </div>
+  {{- end -}}
+  <div class="alert-content">
+    {{ $content | .Page.RenderString | safeHTML }}
+  </div>
+</div>
+
+<style>
+.alert {
+  border: 2px solid var(--border-color);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  background-color: var(--bg-secondary);
+}
+
+.alert-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+}
+
+.alert-icon {
+  font-size: 1.25rem;
+}
+
+.alert-content {
+  color: var(--fg-secondary);
+}
+
+.alert-warning {
+  border-color: #FFD700;
+}
+
+.alert-warning .alert-title {
+  color: #FFD700;
+}
+
+.alert-error {
+  border-color: #FF4444;
+}
+
+.alert-error .alert-title {
+  color: #FF4444;
+}
+
+.alert-success {
+  border-color: #00FF00;
+}
+
+.alert-success .alert-title {
+  color: #00FF00;
+}
+
+.alert-info {
+  border-color: var(--accent);
+}
+</style>

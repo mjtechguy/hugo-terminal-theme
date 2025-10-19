@@ -1,0 +1,33 @@
+{{ if not .IsHome }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li class="breadcrumb-item">
+        <a href="{{ "/" | relURL }}" class="breadcrumb-link">
+          <span class="prompt">&gt;</span> Home
+        </a>
+      </li>
+
+      {{ $sections := split .RelPermalink "/" }}
+      {{ $len := len $sections }}
+      {{ $current := "" }}
+
+      {{ range $index, $section := $sections }}
+        {{ if and (ne $section "") (ne $section "index.html") }}
+          {{ $current = printf "%s/%s" $current $section }}
+          <li class="breadcrumb-separator">/</li>
+          <li class="breadcrumb-item{{ if eq (add $index 1) $len }} active{{ end }}">
+            {{ if eq (add $index 1) $len }}
+              <span class="breadcrumb-current">{{ $.Title }}</span>
+            {{ else }}
+              <a href="{{ $current | relURL }}" class="breadcrumb-link">
+                {{ $section | humanize | title }}
+              </a>
+            {{ end }}
+          </li>
+        {{ end }}
+      {{ end }}
+    </ol>
+  </div>
+</nav>
+{{ end }}

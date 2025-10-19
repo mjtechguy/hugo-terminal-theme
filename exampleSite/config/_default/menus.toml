@@ -1,0 +1,49 @@
+# Navigation Menus
+# Define main navigation and footer menus
+
+# Main menu
+[[main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[main]]
+  name = "Products"
+  url = "/products/"
+  weight = 2
+
+[[main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 3
+
+[[main]]
+  name = "Docs"
+  url = "/docs/"
+  weight = 4
+
+[[main]]
+  name = "About"
+  url = "/about/"
+  weight = 5
+
+[[main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 6
+
+# Footer menu
+[[footer]]
+  name = "Privacy Policy"
+  url = "/privacy/"
+  weight = 1
+
+[[footer]]
+  name = "Terms of Service"
+  url = "/terms/"
+  weight = 2
+
+[[footer]]
+  name = "Support"
+  url = "/support/"
+  weight = 3
